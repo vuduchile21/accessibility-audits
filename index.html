@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Accessibility Audits for Local Governments | Compliance Document Systems</title>
+<meta name="description" content="ADA Title II website accessibility audits for Nebraska cities, counties and special districts. Findings report, prioritized fix list and re-check, handled by email.">
+<style>
+  :root{
+    --ink:#14213d;        /* body text */
+    --navy:#14213d;
+    --muted:#3d4a5c;      /* secondary text, 9:1 on white */
+    --line:#c9d1dc;
+    --bg:#ffffff;
+    --panel:#f3f5f8;
+    --accent:#0b5c3b;     /* links, 7.6:1 on white */
+    --focus:#b35c00;
+  }
+  *{box-sizing:border-box}
+  html{font-size:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:Georgia,"Times New Roman",serif;line-height:1.6;font-size:1.125rem}
+  h1,h2,h3,.brand,nav,.btn,table,.eyebrow,footer{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em;overflow-wrap:anywhere}
+  a:hover{text-decoration-thickness:2px}
+  :focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
+  .skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:.75rem 1rem;z-index:10}
+  .skip:focus{left:1rem;top:1rem;color:#fff}
+  .wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+  header.site{border-bottom:1px solid var(--line)}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;padding-bottom:1rem;flex-wrap:wrap}
+  .brand{color:var(--navy);text-decoration:none;font-weight:700;font-size:1.05rem;line-height:1.25}
+  .brand span{display:block;font-weight:400;font-size:.85rem;color:var(--muted)}
+  nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.25rem;flex-wrap:wrap}
+  nav a{color:var(--navy);font-size:.95rem;font-weight:600}
+  .hero{background:var(--navy);color:#fff;padding:3.5rem 0 3rem}
+  .hero .eyebrow{color:#e8edf4;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 .75rem}
+  .hero h1{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;margin:0 0 1rem;max-width:22ch}
+  .hero p{max-width:40rem;color:#f3f6fa;margin:0 0 1.5rem}
+  .btn{display:inline-block;background:#fff;color:var(--navy);font-weight:700;text-decoration:none;
+       padding:.8rem 1.2rem;border-radius:4px;border:2px solid #fff}
+  .btn:hover{background:#e8edf4}
+  .hero .btn:focus-visible{outline-color:#ffd08a}
+  section{padding:3rem 0;border-bottom:1px solid var(--line)}
+  h2{font-size:1.6rem;line-height:1.25;margin:0 0 1rem;color:var(--navy)}
+  h3{font-size:1.15rem;margin:1.5rem 0 .5rem;color:var(--navy)}
+  .lead{font-size:1.2rem;max-width:44rem}
+  .dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin:1.5rem 0 0;padding:0;list-style:none}
+  .dates li{background:var(--panel);border-left:5px solid var(--navy);padding:1rem 1.25rem}
+  .dates strong{display:block;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:1.3rem}
+  ol.steps{padding-left:1.4rem;max-width:46rem}
+  ol.steps li{margin:0 0 1rem}
+  ol.steps strong{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem}
+  .cols ul{padding-left:1.25rem;margin:0}
+  .cols li{margin-bottom:.5rem}
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:4px;margin-top:1rem}
+  table{border-collapse:collapse;width:100%;font-size:.95rem;min-width:44rem}
+  caption{text-align:left;padding:.9rem 1rem;font-weight:700;background:var(--panel);border-bottom:1px solid var(--line)}
+  th,td{text-align:left;vertical-align:top;padding:.7rem 1rem;border-bottom:1px solid var(--line)}
+  thead th{background:#e6eaf0}
+  tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+  .note{color:var(--muted);font-size:1rem;max-width:46rem}
+  footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
+  footer p{margin:.25rem 0;overflow-wrap:anywhere}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#main">Compliance Document Systems LLC<span>Website accessibility audits · Omaha, Nebraska</span></a>
+    <nav aria-label="Page sections">
+      <ul>
+        <li><a href="#deadline">Deadline</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#sample">Sample report</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">ADA Title II · WCAG 2.1 Level AA</p>
+      <h1>Website accessibility audits for Nebraska local governments</h1>
+      <p>We review your city, county or district website against the federal accessibility standard and hand you a prioritized fix list your web vendor can work from. Everything is handled by email.</p>
+      <a class="btn" href="#contact">Request a free snapshot</a>
+    </div>
+  </div>
+
+  <section id="deadline" aria-labelledby="deadline-h">
+    <div class="wrap">
+      <h2 id="deadline-h">The deadline</h2>
+      <p class="lead">The U.S. Department of Justice requires state and local government websites and mobile apps to meet WCAG 2.1 Level AA. In April 2026 it extended the compliance dates by one year.</p>
+      <ul class="dates">
+        <li><strong>April 26, 2027</strong>Governments serving 50,000 people or more</li>
+        <li><strong>April 26, 2028</strong>Governments serving fewer than 50,000, and special districts</li>
+      </ul>
+      <p class="note">The rule covers web pages, online forms, PDFs, posted video and the outside portals residents use for permits, payments and applications. Read the <a href="https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm">DOJ extension in the Federal Register</a>.</p>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 id="how-h">How it works</h2>
+      <ol class="steps">
+        <li><strong>Free snapshot.</strong> We check your homepage and one public form and email you what we find, with the fix for each item. No meeting, no obligation.</li>
+        <li><strong>Scoped quote.</strong> If you want the full audit, we count your pages, documents and linked portals and send a fixed price.</li>
+        <li><strong>Full audit.</strong> Keyboard testing, screen-reader structure checks, contrast checks and document review across the agreed scope. You receive a findings report and a prioritized fix list.</li>
+        <li><strong>Re-check.</strong> After your vendor makes the fixes, we re-test the same items and update the report.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="scope-h">
+    <div class="wrap">
+      <h2 id="scope-h">What you get, and what we don't do</h2>
+      <div class="cols">
+        <div>
+          <h3>Included</h3>
+          <ul>
+            <li>Findings report tied to specific WCAG 2.1 success criteria</li>
+            <li>Priority for each issue: who it blocks and how badly</li>
+            <li>Plain-language fix notes your web vendor can act on</li>
+            <li>A list of documents that may fall under the rule's archive exceptions, for your review</li>
+            <li>One re-check after fixes</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Not included</h3>
+          <ul>
+            <li>Legal advice or a legal opinion on compliance</li>
+            <li>Certification. No one can certify a site as "ADA compliant"; we document what was tested and found.</li>
+            <li>Code changes. Your web vendor or staff make the fixes.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sample" aria-labelledby="sample-h">
+    <div class="wrap">
+      <h2 id="sample-h">Sample findings</h2>
+      <p class="note">An illustrative excerpt for a fictional city, showing the format of a report. Real reports list every item found across the agreed scope.</p>
+      <div class="table-wrap" role="region" aria-labelledby="sample-cap" tabindex="0">
+        <table>
+          <caption id="sample-cap">Sample City, Nebraska: homepage and online forms (illustrative)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Priority</th>
+              <th scope="col">Issue</th>
+              <th scope="col">WCAG 2.1</th>
+              <th scope="col">Fix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">High</th>
+              <td>Date field is announced as "Click to open calendar" instead of its label, "Date of Request"</td>
+              <td>1.3.1, 3.3.2, 4.1.2</td>
+              <td>Connect the visible label to the input</td>
+            </tr>
+            <tr>
+              <th scope="row">High</th>
+              <td>Utility payment link opens a form that no longer exists</td>
+              <td>Service path (not a criterion)</td>
+              <td>Point the link to the live payment page</td>
+            </tr>
+            <tr>
+              <th scope="row">Medium</th>
+              <td>Section headings read aloud as run-together words, such as "citydepartments"</td>
+              <td>1.3.1, 2.4.6</td>
+              <td>Use real spaces in heading text</td>
+            </tr>
+            <tr>
+              <th scope="row">Medium</th>
+              <td>Council meeting videos have no captions</td>
+              <td>1.2.2</td>
+              <td>Add captions to posted recordings</td>
+            </tr>
+            <tr>
+              <th scope="row">Low</th>
+              <td>Department photo described with the wrong building name</td>
+              <td>1.1.1</td>
+              <td>Write alt text that matches the image</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Request a free snapshot</h2>
+      <p class="lead">Email your website address and the name of the person who handles it. We reply with the snapshot, usually within a few business days.</p>
+      <p><a class="btn" style="background:var(--navy);color:#fff;border-color:var(--navy)" href="mailto:accessibility@compliancedocsystems.com?subject=Free%20accessibility%20snapshot">Email us for a free snapshot</a></p>
+      <p>Or write to <a href="mailto:accessibility@compliancedocsystems.com">accessibility@compliancedocsystems.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Compliance Document Systems LLC · Omaha, Nebraska</p>
+    <p>accessibility@compliancedocsystems.com</p>
+    <p>This page is built to meet WCAG 2.1 Level AA. If anything on it is hard to use, email us and we will fix it.</p>
+  </div>
+</footer>
+</body>
+</html>
